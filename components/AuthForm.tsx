@@ -44,10 +44,10 @@ const AuthForm = ({ type }: { type: string }) => {
             <div className="flex flex-col gap-6 card py-14 px-10">
                 <div className="flex flex-row gap-2 items-center justify-center">
                     <Image src='/logo.svg' alt="logo" height={32} width={38} />
-                    <h2 className="text-primary-100">InterviewPrep</h2>
+                    <h2 className="text-blue-600">InterviewPrep</h2>
                 </div>
 
-                <h3>Mock interviews with AI </h3>
+                <h3 className="text-slate-900">Mock interviews with AI</h3>
 
 
                 <Form {...form}>
