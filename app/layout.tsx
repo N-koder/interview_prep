@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Mona_Sans } from "next/font/google";
 import "./globals.css";
+import { Suspense } from "react";
 
 const monaSans = Mona_Sans({
   variable: "--font-mona-sans",
@@ -23,7 +24,9 @@ export default function RootLayout({
       <body
         className={`${monaSans.className} antialiased bg-slate-50`}
       >
-        {children}
+        <Suspense fallback={<div>Loading...</div>}>
+          {children}
+        </Suspense>
       </body>
     </html>
   );
